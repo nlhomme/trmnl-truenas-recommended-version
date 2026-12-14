@@ -41,7 +41,7 @@ jobs:
           const fs = require('fs');
           const yaml = require('js-yaml');
 
-          const YAML_URL = 'https://raw.githubusercontent.com/truenas/documentation/master/data/software_status_config.yaml';
+          const YAML_URL = 'https://raw.githubusercontent.com/truenas/documentation/refs/heads/main/data/properties/software_status_config.yaml';
 
           const PROFILE_ORDER = ['developer', 'early_adopter', 'general', 'mission_critical'];
           const PROFILE_LABELS = {
